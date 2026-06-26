@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Edit Post</title>
+     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+    <link rel="stylesheet" href="/style.css">
+
+</head>
+<body>
+    
+    <div class="heading-edit"><h1>Edit Your Post</h1></div>
+    <div class="edit">
+        <div class="body-edit">
+    <p>Post Username: <%= post.username %></p>
+    <p>Post ID: <%= post.id %></p>
+    <form method="post" action="/posts/<%=post.id%>/?_method=PATCH">
+        <div class="textedit"><textarea rows="10" cols="30" name="content"><%= post.content %></textarea></div>
+        <div class="submit-edit"><button type="button" class="btn btn-info">Submit</button></div>
+    </form>
+    <div class="back-3"><a href="http://localhost:8080/posts"><button type="button" class="btn btn-outline-info">back</button></a></div>
+    </div>
+    </div>
+</body>
+</html>

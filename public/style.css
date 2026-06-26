@@ -1,0 +1,271 @@
+ body {
+    background: url("background3.jpg") no-repeat center center/cover;
+    min-height: 100vh;
+ }
+
+ /* this style is apply on index.ejs */
+ .card {
+    margin: 1vw;
+    width: 72vw;
+    position: relative;
+    left: 12vw;
+ }
+
+ .navbar {
+    background: linear-gradient(135deg, #0077b6, #00b4d8);
+    display: flex;
+    height: 6vw;
+ }
+
+ h1 {
+    color: white;
+    position: relative;
+    left: 9vw;
+    font-size: 3vw;
+ }
+
+ .buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+ }
+
+ button p {
+    font-size: 1.5vw;
+ }
+
+ .card-title {
+    font-size: 2.4vw;
+    /* margin: 1vw; */
+ }
+
+  .btn1 {
+    position: relative;
+    left: 75vw;
+    top: -4.5vw;
+    height: 6vh;
+    width: 16vw;
+ }
+
+ .btn1 a button {
+    width: 16vw;
+    height: 3.5vw;
+    background-color: white;
+    color: blue;
+ }
+
+ .btn1 button b {
+    font-size: 1.5vw;
+ }
+
+ p {
+    font-size: 2vw;
+ }
+
+ .btn {
+    border-radius: 15vw;
+    width: 13vw;
+    height: 3vw
+ } */
+
+
+
+ /* This style is apply on Show.ejs */
+
+ .All {
+    border: solid black 3px;
+    background-color: #f2c9c9;
+    width: 72vw;
+    height: 20vw;
+    position: relative;
+    left: 13vw;
+    top: 7.3vw;
+
+ }
+
+ .heading-show h1 {
+    width: 72vw;
+    height: 4vw;
+    position: relative;
+    left: 13vw;
+    top: 7.6vw;
+    background-color: red;
+    color: white;
+    border: solid black 3px;
+    justify-content: center;
+    display: flex;
+ }
+
+ .back-1 {
+    position: relative;
+    top: 13vw;
+    left: 65.5vw;
+    width: 13vw;
+ }
+
+ .back-1 button {
+    background-color: white;
+    color: black;
+    width: 20vw;
+ }
+
+ .card-text {
+    border: solid black 3px;
+    margin: 1vw;
+    background-color: white;
+    border-radius: 10px;
+    height: 60px;
+ }
+
+
+
+ /* This style apply on new.ejs */
+ .input {
+    border: solid black 3px;
+    width: 60vw;
+    height: 30vw;
+    position: relative;
+    left: 18vw;
+    top: 6.7vw;
+    background-color: #f2c9c9;
+ }
+
+ .cont {
+    margin: 25px;
+    display: flex;
+ }
+
+ .cont p {
+    position: relative;
+    top: 0.3vw;
+ }
+
+ .input input {
+    width: 29vw;
+    height: 2.3vw;
+    position: relative;
+    left: 1vw;
+    top: 1vw;
+    border-radius: 7px;
+    border: solid black 3px;
+ }
+
+ .heading-new h1 {
+    width: 60vw;
+    position: relative;
+    left: 18vw;
+    top: 7vw;
+    background-color: red;
+    border: solid black;
+    display: flex;
+    justify-content: center;
+    height: 4.8vw;
+ }
+
+ textarea {
+    border-radius: 10px;
+    height: 10vw;
+    width: 45vw;
+    position: relative;
+    top: -2vw;
+    left: 0.7vw;
+    border: solid black 3px;
+
+ }
+
+ .text {
+    display: flex;
+    margin: 25px;
+ }
+
+ .text p {
+    position: relative;
+    width: 10vw;
+    top: -3vw;
+ }
+
+ .btnnew button {
+    position: relative;
+    left: 15vw;
+    width: 30vw;
+    top: -2vw;
+ }
+
+ .back-2 {
+    position: relative;
+    top: 12vw;
+    left: 58.5vw;
+    width: 13vw;
+ }
+
+ .back-2 button {
+    background-color: white;
+    color: black;
+    width: 20vw;
+ }
+
+
+
+
+
+
+ /* Edit section */
+ .edit {
+    border: solid black 3px;
+    width: 65vw;
+    position: relative;
+    left: 15vw;
+    top: 6.7vw;
+    height: 30vw;
+    background-color: #f2c9c9;
+ }
+
+ .heading-edit h1 {
+
+    width: 65vw;
+    position: relative;
+    left: 15vw;
+    top: 6.7vw;
+    background-color: red;
+    border: solid black;
+    display: flex;
+    justify-content: center;
+    height: 4.5vw;
+ }
+
+ .textedit textarea {
+    border-radius: 10px;
+    height: 14vw;
+    width: 54vw;
+    position: relative;
+    top: 2vw;
+    left: 5.7vw;
+    font-size: 2vw;
+    border: solid black 3px;
+ }
+
+ .edit p {
+    font-size: 2vw;
+    margin: 10px;
+    color: black;
+ }
+
+ .submit-edit button {
+    position: relative;
+    top: 3vw;
+    left: 15vw;
+    width: 33vw;
+ }
+
+ .back-3 {
+    position: relative;
+    top: 9vw;
+    left: 45.5vw;
+    width: 13vw;
+ }
+
+ .back-3 button {
+    background-color: white;
+    color: black;
+    width: 20vw;
+ }
